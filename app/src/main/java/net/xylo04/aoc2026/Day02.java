@@ -35,4 +35,8 @@ public class Day02 {
     }
     return distance;
   }
+
+  public String sortPath(String path) {
+    return path;
+  }
 }
