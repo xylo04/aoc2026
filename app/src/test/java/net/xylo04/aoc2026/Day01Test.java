@@ -9,27 +9,8 @@ import static org.junit.Assert.assertEquals;
 
 public class Day01Test {
 
-  private static final List<Integer> BOX_IDS = List.of(57,
-    57,
-    55,
-    57,
-    76,
-    78,
-    57,
-    45,
-    43,
-    78,
-    43,
-    76,
-    43,
-    78,
-    57,
-    45,
-    57,
-    76,
-    43,
-    43,
-    76);
+  private static final List<Integer> BOX_IDS =
+      List.of(57, 57, 55, 57, 76, 78, 57, 45, 43, 78, 43, 76, 43, 78, 57, 45, 57, 76, 43, 43, 76);
 
   @Test
   public void testMostCommonIds() {
