@@ -8,7 +8,7 @@ public class Day02Test {
 
   @Test
   public void testExample1() {
-    String path = "roygbvroygbvroygbvroygbvroygbvroygbvroygbvroygbv";
+    String path = "obbvb";
     Integer expectedDistance = 16;
     Integer actualDistance = new Day02().distance(path);
     assertEquals(expectedDistance, actualDistance);
