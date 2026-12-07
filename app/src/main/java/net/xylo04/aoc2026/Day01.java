@@ -42,10 +42,9 @@ public class Day01 {
 
   private static @NonNull Set<Integer> topThreeIds(
       List<Integer> boxIds, Comparator<Map.Entry<Integer, Integer>> comparator) {
-    Map<Integer, Integer> frequencyMap = new HashMap<>();
-    for (Integer id : boxIds) {
-      frequencyMap.put(id, frequencyMap.getOrDefault(id, 0) + 1);
-    }
+    Map<Integer, Integer> frequencyMap =
+        boxIds.stream()
+          .collect(Collectors.toMap(id -> id, id -> 1, Integer::sum, HashMap::new));
     return frequencyMap.entrySet().stream()
         .sorted(comparator)
         .limit(3)
