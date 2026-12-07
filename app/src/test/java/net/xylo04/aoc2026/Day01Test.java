@@ -22,9 +22,9 @@ public class Day01Test {
 
   @Test
   public void testLeastCommonIds() {
-    Set<Integer> expectedMostCommon = Set.of(45, 78, 55);
-    Set<Integer> actualMostCommon = new Day01().leastCommonIds(BOX_IDS);
-    assertEquals(3, actualMostCommon.size());
-    assertEquals(expectedMostCommon, actualMostCommon);
+    Set<Integer> expectedLeastCommon = Set.of(45, 78, 55);
+    Set<Integer> actualLeastCommon = new Day01().leastCommonIds(BOX_IDS);
+    assertEquals(3, actualLeastCommon.size());
+    assertEquals(expectedLeastCommon, actualLeastCommon);
   }
 }
